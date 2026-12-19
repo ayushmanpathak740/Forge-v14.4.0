@@ -1,0 +1,41 @@
+name: FORGE quality gates
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browser-quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install JavaScript dependencies
+        run: npm install --no-audit --no-fund
+      - name: Install Chromium for Playwright
+        run: npx playwright install --with-deps chromium
+      - name: Check JavaScript module syntax and shared bindings
+        run: npm run check:syntax
+      - name: Run offline smoke and storage compatibility checks
+        run: npm run test:smoke
+      - name: Run Playwright and axe accessibility suite
+        run: npm test
+      - name: Upload browser test report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: forge-playwright-report
+          path: playwright-report/
+          if-no-files-found: ignore
