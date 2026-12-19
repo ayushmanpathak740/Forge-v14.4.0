@@ -1,0 +1,22 @@
+{
+  "name": "forge-personal-edition",
+  "version": "14.4.0",
+  "private": true,
+  "description": "FORGE v14.4.0 modular source and Playwright quality suite",
+  "scripts": {
+    "postinstall": "node tools/vendor-dompurify.mjs",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "check:syntax": "node tools/check-syntax.mjs",
+    "test:smoke": "python tests/quick_verify.py",
+    "test:all": "npm run check:syntax && npm run test:smoke && npm test"
+  },
+  "dependencies": {
+    "dompurify": "3.5.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "axe-core": "4.14.1"
+  }
+}

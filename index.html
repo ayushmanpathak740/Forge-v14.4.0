@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'none'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' http://localhost:* http://127.0.0.1:*; worker-src 'self'; manifest-src 'self'; form-action 'self'">
+<link rel="apple-touch-icon" href="./icons/forge-180.png">
+<meta name="description" content="FORGE v14.4.0 Personal Edition — private productivity, knowledge, goals, wellbeing and AI-assisted insight." />
+<meta name="application-name" content="FORGE Personal Edition" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="FORGE" />
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#641824">
+<link rel="stylesheet" href="./styles/legacy-layer-01.css">
+<link rel="stylesheet" href="./styles/legacy-layer-02.css">
+<link rel="stylesheet" href="./styles/legacy-layer-03.css">
+<link rel="stylesheet" href="./styles/legacy-layer-04.css">
+<link rel="stylesheet" href="./styles/legacy-layer-05.css">
+<link rel="stylesheet" href="./styles/legacy-layer-06.css">
+<link rel="stylesheet" href="./styles/legacy-layer-07.css">
+<link rel="stylesheet" href="./styles/legacy-layer-08.css">
+<link rel="stylesheet" href="./styles/legacy-layer-09.css">
+<link rel="stylesheet" href="./styles/legacy-layer-10.css">
+<link rel="stylesheet" href="./styles/legacy-layer-11.css">
+<link rel="stylesheet" href="./styles/legacy-layer-12.css">
+<link rel="stylesheet" href="./styles/forge-editorial.css">
+<link rel="stylesheet" href="./styles/runtime.css">
+<title>FORGE · Personal Knowledge & Life OS · v14.4.0 Personal Edition</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body><a class="skip-link" href="#app">Skip to main content</a><div class="shell">
+<header class="masthead forge-masthead">
+ <div class="brandline"><span class="kicker">PERSONAL KNOWLEDGE SYSTEM</span><span class="edition">LOCAL · PRIVATE · YOURS</span></div>
+ <h1 class="brand-title">FORGE<span class="brand-period">.</span></h1>
+ <div class="subhead">PERSONAL KNOWLEDGE & LIFE OS · LOCAL-FIRST · PRIVATE BY DESIGN</div>
+</header>
+<div class="utility-bar" role="toolbar" aria-label="Quick tools">
+ <button type="button" id="sidebarToggle" aria-controls="sidebar" aria-expanded="true" title="Collapse or expand navigation"><svg class="forge-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+ <label class="global-search-label"><span class="sr-only">Search the entire planner</span><svg class="forge-toolbar-search-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input id="globalSearch" type="search" autocomplete="off" placeholder="Search FORGE…  ( / )" aria-label="Search tasks, projects, notes, goals, events and all personal records" aria-controls="globalSearchResults" aria-expanded="false"></label>
+ <button type="button" id="quickAddOpen" class="primary"><svg class="forge-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Quick add</span></button>
+ <button type="button" id="themeToggle" aria-label="Cycle appearance mode" title="Cycle Glassmorphism, Light and Dark appearance modes"><svg class="forge-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5 8.5 8.5 0 1 0 20.5 14.5z"/></svg></button>
+</div>
+<div id="globalSearchResults" class="search-results" role="region" aria-label="Search results" hidden></div>
+<div class="layout-shell">
+ <aside id="sidebar" class="sidebar" aria-label="Section navigation"></aside>
+ <div class="workspace-column">
+  <nav id="nav" aria-label="Primary navigation"></nav>
+  <main id="app" aria-live="polite" tabindex="-1"></main>
+ </div>
+</div>
+<div id="modalRoot"></div>
+<footer><span>FORGE · LOCAL-FIRST PERSONAL OS</span><span id="saveStatus" role="status">CHECKING DEVICE STORAGE…</span></footer>
+</div>
+<script defer src="./config/forge-config.js"></script>
+<script defer src="./scripts/00-style-bridge.js"></script>
+<script defer src="./scripts/01-foundation.js"></script>
+<script defer src="./scripts/02-planning-model.js"></script>
+<script defer src="./scripts/03-storage-and-migrations.js"></script>
+<script defer src="./scripts/04-planning-views.js"></script>
+<script defer src="./scripts/05-workspace-views.js"></script>
+<script defer src="./scripts/06-planner-operations.js"></script>
+<script defer src="./scripts/07-data-and-recovery.js"></script>
+<script defer src="./scripts/08-knowledge-workspace.js"></script>
+<script defer src="./scripts/09-personal-workspace.js"></script>
+<script defer src="./scripts/10-intelligence.js"></script>
+<script defer src="./scripts/12-pwa-and-backups.js"></script>
+
+</body></html>

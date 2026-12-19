@@ -1,0 +1,24 @@
+{
+  "name": "FORGE Personal Edition",
+  "short_name": "FORGE",
+  "description": "Local-first personal knowledge and productivity workspace.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f3",
+  "theme_color": "#641824",
+  "icons": [
+    {
+      "src": "./icons/forge-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/forge-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

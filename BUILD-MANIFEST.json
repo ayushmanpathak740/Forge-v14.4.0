@@ -1,0 +1,252 @@
+{
+  "name": "FORGE Personal Edition",
+  "version": "14.4.0",
+  "baseline": "FORGE_Student_Workspace_Consolidated.html",
+  "baseline_sha256": "ba85b2da247812bf86a65e8785e18886dad9350fd4f0bfc8f5c2d2bfccc4b85e",
+  "generated_at": "2026-12-19T11:47:55+05:30",
+  "data_schema_version": 12,
+  "storage_compatibility": {
+    "legacy_key": "cc12",
+    "live_key": "academicCommandCenter2026",
+    "backup_key": "academicCommandCenterBackup",
+    "indexeddb": "AcademicCommandCenterDB",
+    "object_store": "records"
+  },
+  "files": [
+    {
+      "path": ".github/workflows/quality.yml",
+      "bytes": 1156,
+      "sha256": "6e3122378a7fa6bd3a2a098acee0ff89f08d04d90f15afbe1fd7d8f3582f1bc3"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 57,
+      "sha256": "332d4a21a55402606edab812883c5375169a07bb47af711bc5b08c6bdf5ee611"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5430,
+      "sha256": "6edacb3a120eefe3d0c0cb2ecdacbeaf2d0738f9e5a6e6a85aafed2c14bdde80"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "bytes": 4485,
+      "sha256": "96928ad04b63daf3ef4bca3fef8689be45c0678a0b3bdd863d7a05b314512a6b"
+    },
+    {
+      "path": "_headers",
+      "bytes": 466,
+      "sha256": "4259b4a5ba49699e8ce10bf5375d455eea92f639b2679917b383c02b8b62f998"
+    },
+    {
+      "path": "config/forge-config.js",
+      "bytes": 169,
+      "sha256": "81b2832bb5c573de89c21b1b8f2a4577ec2dce58bd99144c722170725eaf1d78"
+    },
+    {
+      "path": "icons/forge-180.png",
+      "bytes": 3029,
+      "sha256": "d660a550581470cb954182ded8b73bb8b230fd257cdb6112b9b490ae8fe0bf74"
+    },
+    {
+      "path": "icons/forge-192.png",
+      "bytes": 3211,
+      "sha256": "c43cab4fd258b100f0b6c65568abee9a4e0f94a051292ef41cef9143831fc1b9"
+    },
+    {
+      "path": "icons/forge-192.svg",
+      "bytes": 242,
+      "sha256": "c2e6ecbea015f6579791ed38f0e20b7fbad4c6007a949f335cfbf85975b5f076"
+    },
+    {
+      "path": "icons/forge-512.png",
+      "bytes": 9407,
+      "sha256": "1ea19365272c9bad2516f1a6cb7c491901d89aa03b9b25ae26ee84311300feed"
+    },
+    {
+      "path": "icons/forge-512.svg",
+      "bytes": 242,
+      "sha256": "c2e6ecbea015f6579791ed38f0e20b7fbad4c6007a949f335cfbf85975b5f076"
+    },
+    {
+      "path": "index.html",
+      "bytes": 5552,
+      "sha256": "19bc0cc47967caee831f2e040982151a5d58623e9be428c87c8894205ac15ea4"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 549,
+      "sha256": "4c1cb39f9cd31e81e994f34db4276432c0efb25de5f1339f14c08a4b48e7fcec"
+    },
+    {
+      "path": "package.json",
+      "bytes": 667,
+      "sha256": "655d4159a30d260b3556a0db58eb2be256e98e8764e5d5374d09ab857c29ccf1"
+    },
+    {
+      "path": "playwright.config.ts",
+      "bytes": 822,
+      "sha256": "2b3aa1868a754a09b26b850064dff18784e6119ce082524954769ec28b5f7894"
+    },
+    {
+      "path": "scripts/00-style-bridge.js",
+      "bytes": 5670,
+      "sha256": "4fc7bc58a4a7436641a489a26021d0a7e42b09aa28acde9fca5d248a1cb34427"
+    },
+    {
+      "path": "scripts/01-foundation.js",
+      "bytes": 55307,
+      "sha256": "914b086149e5f5328f528bac07e1b44e2baa2d451be223b07bb0663784ae52ef"
+    },
+    {
+      "path": "scripts/02-planning-model.js",
+      "bytes": 51794,
+      "sha256": "e12236d254ac614fbc56b36c520cf74d60d2cf2c353398f11d9d8cfe2c75963b"
+    },
+    {
+      "path": "scripts/03-storage-and-migrations.js",
+      "bytes": 45471,
+      "sha256": "9981a168287498aa386140b4925d9cfb1254a7d038e6fb7188880a42a0a454a9"
+    },
+    {
+      "path": "scripts/04-planning-views.js",
+      "bytes": 55628,
+      "sha256": "4c1bdfa7885fb1c4d8afbc830bf9b3fc5665240cddb3fb9381f183b00ea0204b"
+    },
+    {
+      "path": "scripts/05-workspace-views.js",
+      "bytes": 39721,
+      "sha256": "3368e03feb805ef1821f3244acef23b49d302be87cb5a3eeeae9d1631734a585"
+    },
+    {
+      "path": "scripts/06-planner-operations.js",
+      "bytes": 54389,
+      "sha256": "f5fb7634c0e4bf885fa0f668313582df2119d94343f50607d53650e32d6fcba8"
+    },
+    {
+      "path": "scripts/07-data-and-recovery.js",
+      "bytes": 50300,
+      "sha256": "f6651b428a18a0c4e6a69c7e3faf84c2069a3040eac4b2b7b4391e714cf2da00"
+    },
+    {
+      "path": "scripts/08-knowledge-workspace.js",
+      "bytes": 51905,
+      "sha256": "9deea812c53bb4d9c1d4516a247f3e1b056110a94e2b4d001429c50cfb19d5a3"
+    },
+    {
+      "path": "scripts/09-personal-workspace.js",
+      "bytes": 52238,
+      "sha256": "f3bd5dbfac099a5f8177bb376822dc7d28419e58173aecd1bf00622dc6b3cc3e"
+    },
+    {
+      "path": "scripts/10-intelligence.js",
+      "bytes": 41747,
+      "sha256": "6072cf96113b33e5d5634b7b492da355cd4042db4cd4768f3fd1532e95a832e5"
+    },
+    {
+      "path": "scripts/12-pwa-and-backups.js",
+      "bytes": 5421,
+      "sha256": "91b383eaf5446829e3ae5e2ab18a2c60c4630ed9599aaf06533a3e46558248fb"
+    },
+    {
+      "path": "service-worker.js",
+      "bytes": 2086,
+      "sha256": "6a17431d03e774b90687663971c7d7463b2d0e841038d8cbc261505a0079ffcf"
+    },
+    {
+      "path": "styles/forge-editorial.css",
+      "bytes": 29241,
+      "sha256": "86d9104274fed201dcae9b2764b90057731028478adb2a3a6a4466c373cb0fce"
+    },
+    {
+      "path": "styles/legacy-layer-01.css",
+      "bytes": 137425,
+      "sha256": "4da6fe9b9fae95153cee9c606c61009578247800ac59fdae0f7d802815dc6aff"
+    },
+    {
+      "path": "styles/legacy-layer-02.css",
+      "bytes": 30110,
+      "sha256": "2cf111754ff7b4ce85381dfb881e6e482b9b218d17cc2ef0e2bf51c44c1eca91"
+    },
+    {
+      "path": "styles/legacy-layer-03.css",
+      "bytes": 7915,
+      "sha256": "cfed319c5b3060ec76ab19d5e9301198e2b7f846dc6214c5d1832ffd1c94f6e3"
+    },
+    {
+      "path": "styles/legacy-layer-04.css",
+      "bytes": 14437,
+      "sha256": "bc33ee22d72a9bf8b5ce1854ba2c099e03e4a8eb600a0c320a64cc06d041a975"
+    },
+    {
+      "path": "styles/legacy-layer-05.css",
+      "bytes": 5086,
+      "sha256": "61988603a6202aebf7ed75e99254d5ae66028ba63bffb1bf25f9fb1dfe905899"
+    },
+    {
+      "path": "styles/legacy-layer-06.css",
+      "bytes": 7919,
+      "sha256": "99b0b98b6d2e1f325e469ee965a07456099ed289799b26cf64f88f24c060cfd2"
+    },
+    {
+      "path": "styles/legacy-layer-07.css",
+      "bytes": 6287,
+      "sha256": "151dce7c6d903655eea0e445691682c9dba1b4ab3a79041f0feafeb575a1e8fe"
+    },
+    {
+      "path": "styles/legacy-layer-08.css",
+      "bytes": 17776,
+      "sha256": "0951b4942903d07b47cdaf3302a9e24920b83b08d38aa4e1e1ed48ebc0d424a2"
+    },
+    {
+      "path": "styles/legacy-layer-09.css",
+      "bytes": 21992,
+      "sha256": "9db6f655882ac8175c13d77df1a2b2b46c4cb18d1e490d1962a06c48814505a8"
+    },
+    {
+      "path": "styles/legacy-layer-10.css",
+      "bytes": 2651,
+      "sha256": "44ffc7e1deed390965c6cd5fd279db6392b47b9ae538ab7a040b164982e3aea7"
+    },
+    {
+      "path": "styles/legacy-layer-11.css",
+      "bytes": 227,
+      "sha256": "ccb79d72af242d44b28f7340fc8ce2bfbe51aceb979016d6c5f39c9d6fcaf44c"
+    },
+    {
+      "path": "styles/legacy-layer-12.css",
+      "bytes": 8970,
+      "sha256": "9667965d7a801212508a2ef368e91404049f7f6d738d6a68196db0d289653740"
+    },
+    {
+      "path": "styles/print.css",
+      "bytes": 971,
+      "sha256": "d13f59bf918a8d8d0f21f866d6fb524d61c6017b4654f4e44c8c0e53f36934ad"
+    },
+    {
+      "path": "styles/runtime.css",
+      "bytes": 81,
+      "sha256": "0c1642be5d8a3f4d20f81184b2bac7ec2e73fa545c4fc930c5ad1c7ccf827907"
+    },
+    {
+      "path": "tests/forge.spec.ts",
+      "bytes": 9042,
+      "sha256": "feb4c77e68123928f1c3c10d398e4251bf05531a93635306acd8eccab2e3ed8d"
+    },
+    {
+      "path": "tests/quick_verify.py",
+      "bytes": 13467,
+      "sha256": "aadf0af1b678c7ac725f8a026f61886c08a230f271d2086c24c7cfbefa3a1630"
+    },
+    {
+      "path": "tools/check-syntax.mjs",
+      "bytes": 1102,
+      "sha256": "7aa3c6c8f4ee0f3cfd05cc1474ed3c41a7196ea89449f3fe82a911c6bf6bf8df"
+    },
+    {
+      "path": "tools/vendor-dompurify.mjs",
+      "bytes": 1804,
+      "sha256": "7161e18a4b69edb6ecf7b0b8ba83a5d4961bc66727035509ae848a2a1ef3d620"
+    }
+  ]
+}
