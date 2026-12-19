@@ -1,0 +1,327 @@
+/* Preserved FORGE v14.3.9 style block 02; cascade order retained. */
+/* FORGE v14.2 — global contrast, spacing and edge-safety pass */
+:root{
+ --forge-panel-gutter:clamp(14px,1.8vw,21px);
+ --forge-panel-radius:18px;
+ --forge-text-strong:#302328;
+ --forge-text-muted:#71656a;
+ --forge-maroon-contrast:#fff9f6;
+}
+/* Keep content inside rounded surfaces, including nested grid/flex children. */
+#app :where(.card,.advanced-panel,.widget-card,.accuracy-metric,.control-card,
+ .calendar-main-card,.planner-panel,.mood-card,.motivation-card,.home-next-card,
+ .home-date-card,.safety-panel,.home-surface,.forge-panel,.forge-focus-card,
+ .forge-recent,.modal-panel,.calendar-shell,.calendar-stats,.subject-day,
+ .subject-pie-card,.countdown-card,.workload-day,.agenda-event,.mood-history,
+ .retention-note,.recovery-record,.chapter-readiness-panel,.safety-advanced){
+ min-width:0;
+ padding-inline:var(--forge-panel-gutter);
+}
+#app :where(.card,.advanced-panel,.widget-card,.accuracy-metric,.control-card,
+ .calendar-main-card,.planner-panel,.mood-card,.motivation-card,.home-next-card,
+ .home-date-card,.safety-panel,.home-surface,.forge-panel,.forge-focus-card,
+ .forge-recent,.modal-panel,.calendar-shell,.calendar-stats,.subject-day,
+ .subject-pie-card,.countdown-card,.workload-day,.agenda-event,.mood-history,
+ .retention-note,.recovery-record,.chapter-readiness-panel,.safety-advanced) > *{
+ min-width:0;
+ max-width:100%;
+}
+#app :where(p,li,small,strong,b,span,label,a,summary,figcaption,output){
+ overflow-wrap:anywhere;
+}
+#app :where(.card,.advanced-panel,.widget-card,.control-card,.safety-panel,
+ .forge-panel,.forge-focus-card,.home-surface,.home-next-card,.home-date-card) :where(h1,h2,h3,h4,p){
+ max-width:100%;
+}#app :where(button,.btn,a.button-link){
+ max-width:100%;
+ min-width:0;
+ white-space:normal;
+ overflow-wrap:anywhere;
+ line-height:1.35;
+}
+#app :where(input,select,textarea){min-width:0;max-width:100%;}
+#app :where(.grid,.fields,.form-grid,.home-content-grid,.home-stat-row,
+ .safety-status-grid,.storage-health-grid,.forge-focus-grid,.forge-lower-grid){
+ min-width:0;
+}
+/* Maroon Glass: define readable text roles explicitly instead of inheriting a
+   nearby section's foreground colour. */
+body[data-theme="maroon-glass"]{
+ --ui-text:#302328;
+ --ui-muted:#6d6065;
+ --ui-accent:#641824;
+ --ui-accent-strong:#4a111b;
+ --ui-accent-text:#fff9f6;
+}
+body[data-theme="maroon-glass"] #app :where(.card,.advanced-panel,.widget-card,
+ .accuracy-metric,.control-card,.calendar-main-card,.planner-panel,.mood-card,
+ .home-next-card,.home-date-card,.safety-panel,.home-surface,.forge-panel,
+ .forge-focus-card,.forge-recent,.calendar-shell,.calendar-stats,.subject-day,
+ .subject-pie-card,.countdown-card,.workload-day,.agenda-event,.mood-history,
+ .retention-note,.recovery-record,.chapter-readiness-panel,.safety-advanced){
+ color:var(--ui-text)!important;
+}
+body[data-theme="maroon-glass"] #app :where(.card,.advanced-panel,.widget-card,
+ .accuracy-metric,.control-card,.calendar-main-card,.planner-panel,.mood-card,
+ .home-next-card,.home-date-card,.safety-panel,.home-surface,.forge-panel,
+ .forge-focus-card,.forge-recent,.calendar-shell,.calendar-stats,.subject-day,
+ .subject-pie-card,.countdown-card,.workload-day,.agenda-event,.mood-history,
+ .retention-note,.recovery-record,.chapter-readiness-panel,.safety-advanced)
+ :where(p,li,span,strong,b,em,small,label,summary,figcaption,output){
+ color:var(--ui-text);
+}
+body[data-theme="maroon-glass"] #app :where(.muted,.small,.desc,.eyebrow,
+ .safety-hint,.storage-health-grid small,.home-list-row small,.home-note small,
+ .forge-eyebrow,.drag-hint){color:var(--ui-muted)!important;}
+body[data-theme="maroon-glass"] #app :where(h1,h2,h3,h4,h5,h6,.metric,
+ .chapter-name,.section-title,.safety-status-card b,.home-stat b){
+ color:var(--ui-accent)!important;
+}
+/* Featured maroon surfaces always use a light foreground, including secondary
+   copy; interactive controls retain their own high-contrast treatment. */
+body[data-theme="maroon-glass"] #app :where(.focus-box,.motivation-card,
+ .deadline-strip,.calendar-commandbar,.calendar-month-title,.planner-hero,
+ .maroon-panel,.calendar-toolbar,.calendar-header,.calendar-selected){
+ color:var(--ui-accent-text)!important;
+ padding:clamp(16px,2.2vw,24px)!important;
+}
+body[data-theme="maroon-glass"] #app :where(.focus-box,.motivation-card,
+ .deadline-strip,.calendar-commandbar,.calendar-month-title,.planner-hero,
+ .maroon-panel,.calendar-toolbar,.calendar-header,.calendar-selected)
+ :where(h1,h2,h3,h4,h5,h6,p,li,span,strong,b,em,small,label,summary,a){
+ color:var(--ui-accent-text)!important;
+}
+body[data-theme="maroon-glass"] #app :where(.focus-box,.motivation-card,
+ .deadline-strip,.calendar-commandbar,.calendar-month-title,.planner-hero,
+ .maroon-panel,.calendar-toolbar,.calendar-header,.calendar-selected)
+ :where(button,.btn,a.button-link){
+ background:rgba(255,250,247,.94)!important;
+ color:#541522!important;
+ border-color:rgba(255,255,255,.8)!important;
+}
+body[data-theme="maroon-glass"] #app :where(.focus-box,.motivation-card,
+ .deadline-strip,.calendar-commandbar,.calendar-month-title,.planner-hero,
+ .maroon-panel,.calendar-toolbar,.calendar-header,.calendar-selected)
+ :where(input,select,textarea){
+ background:rgba(255,255,255,.94)!important;
+ color:#302328!important;
+ border-color:rgba(255,255,255,.9)!important;
+}
+body[data-theme="maroon-glass"] #app :where(.focus-box,.motivation-card,
+ .deadline-strip,.calendar-commandbar,.calendar-month-title,.planner-hero,
+ .maroon-panel,.calendar-toolbar,.calendar-header,.calendar-selected)
+ :where(.muted,.small,.desc){color:#f3dfe2!important;}
+/* Cards with overflow clipping must keep their content inset. */
+body[data-theme="maroon-glass"] #app :where(.card,.advanced-panel,.widget-card,
+ .accuracy-metric,.forge-panel,.forge-focus-card,.forge-recent,.control-card,
+ .calendar-main-card,.planner-panel,.mood-card,.motivation-card,.home-next-card,
+ .home-date-card){padding:var(--forge-panel-gutter)!important;}
+/* Avoid the decorative card accent line sitting on top of content. */
+#app .card:before{pointer-events:none;}
+@media(max-width:680px){
+ :root{--forge-panel-gutter:14px;}
+ #app :where(.card,.advanced-panel,.widget-card,.accuracy-metric,.control-card,
+  .calendar-main-card,.planner-panel,.mood-card,.motivation-card,.home-next-card,
+  .home-date-card,.safety-panel,.home-surface,.forge-panel,.forge-focus-card,
+  .forge-recent,.calendar-shell,.calendar-stats,.subject-day,.subject-pie-card,
+  .countdown-card,.workload-day,.agenda-event,.mood-history,.retention-note,
+  .recovery-record,.chapter-readiness-panel,.safety-advanced){padding:14px!important;}}
+
+
+
+/* FORGE v14.3.2 — theme-faithful homepage + contrast repair (scoped; no theme setting changes) */
+body{position:relative!important;}
+body:before{opacity:.038!important;mix-blend-mode:soft-light!important;}
+body[data-theme="light"]{
+ background:
+  radial-gradient(ellipse at 6% 2%,rgba(100,24,36,.055),transparent 31%),
+  radial-gradient(ellipse at 96% 26%,rgba(164,59,67,.035),transparent 29%),
+  linear-gradient(145deg,#f6f4f1 0%,#f2efec 52%,#f7f5f2 100%)!important;
+}
+body[data-theme="maroon-glass"]{
+ background:
+  radial-gradient(ellipse at 5% 2%,rgba(100,24,36,.13),transparent 34%),
+  radial-gradient(ellipse at 96% 18%,rgba(255,255,255,.65),transparent 32%),
+  linear-gradient(145deg,#eee7df 0%,#f5eee8 54%,#e9dfd9 100%)!important;
+}
+body[data-theme="dark"]{
+ background:
+  radial-gradient(ellipse at 4% 0%,rgba(100,24,36,.26),transparent 38%),
+  radial-gradient(ellipse at 100% 50%,rgba(110,31,54,.13),transparent 34%),
+  linear-gradient(145deg,#171418 0%,#211a20 58%,#18151a 100%)!important;
+}
+/* Toolbar: actual inline outline icons, balanced gaps, and responsive search/action widths. */
+.utility-bar{display:grid!important;grid-template-columns:auto minmax(120px,1fr) auto auto!important;align-items:center!important;gap:9px!important;padding:8px 10px!important;min-width:0!important;}
+.utility-bar>button{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;min-height:42px!important;padding:9px 13px!important;white-space:nowrap!important;line-height:1.2!important;}
+.utility-bar>button .forge-icon{width:17px!important;height:17px!important;flex:0 0 17px!important;}
+.utility-bar .global-search-label{display:flex!important;align-items:center!important;gap:8px!important;min-width:0!important;width:100%!important;height:42px!important;padding:0 11px!important;border:1px solid var(--ui-border)!important;border-radius:12px!important;background:var(--ui-input)!important;color:var(--ui-muted)!important;}
+.utility-bar .global-search-label input{flex:1 1 auto!important;width:100%!important;min-width:0!important;height:38px!important;padding:7px 0!important;border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;color:var(--ui-text)!important;}
+.utility-bar .global-search-label input:focus{outline:0!important;}
+.forge-toolbar-search-icon{flex:0 0 17px;color:var(--ui-muted);}
+.utility-bar #quickAddOpen{font-size:12px!important;width:auto!important;min-width:0!important;}
+.utility-bar #quickAddOpen:before{display:none!important;content:none!important;}
+@media(max-width:680px){
+ .utility-bar{grid-template-columns:40px minmax(0,1fr) auto 40px!important;gap:6px!important;padding:6px!important;}
+ .utility-bar>button{min-width:0!important;min-height:40px!important;padding:7px 9px!important;}
+ .utility-bar #sidebarToggle span{display:none!important;}
+ .utility-bar #quickAddOpen span{display:inline!important;font-size:11px!important;}
+ .utility-bar #quickAddOpen{min-width:78px!important;padding-inline:9px!important;}
+ .utility-bar #themeToggle{width:40px!important;}
+ .utility-bar .global-search-label{height:40px!important;padding:0 8px!important;gap:6px!important;}
+ .utility-bar .global-search-label input{font-size:11px!important;}
+}
+@media(max-width:370px){
+ .utility-bar{grid-template-columns:36px minmax(0,1fr) 38px 36px!important;gap:4px!important;}
+ .utility-bar #quickAddOpen{width:38px!important;min-width:38px!important;padding:7px!important;font-size:0!important;}
+ .utility-bar #quickAddOpen span{display:none!important;}
+ .utility-bar #quickAddOpen .forge-icon{width:18px!important;height:18px!important;}
+}
+
+/* Home-only layered atmosphere: all hue remains maroon; page background stays theme-specific. */
+#app .forge-home-page{position:relative;isolation:isolate;min-width:0;padding:4px 0 18px;}
+#app .forge-home-page:before{content:"";position:absolute;z-index:-1;pointer-events:none;inset:-14px -12px 0;border-radius:26px;background:
+ radial-gradient(ellipse at 4% 7%,rgba(100,24,36,.075),transparent 32%),
+ radial-gradient(ellipse at 94% 32%,rgba(164,59,67,.055),transparent 32%),
+ radial-gradient(ellipse at 55% 100%,rgba(100,24,36,.045),transparent 36%);}
+#app .forge-home-header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:8px 2px 17px;min-width:0;}
+#app .forge-home-greeting{min-width:0;flex:1 1 auto;}
+#app .forge-home-eyebrow{display:block;color:var(--ui-muted);font:800 9px/1.45 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;}
+#app .forge-home-greeting h2{margin:7px 0 5px!important;color:var(--ui-accent)!important;font:900 clamp(30px,4.5vw,46px)/1.03 system-ui,sans-serif!important;letter-spacing:-.055em!important;}
+#app .forge-home-greeting p{margin:0;color:var(--ui-muted);font-size:13px;}
+#app .forge-home-clock{flex:0 0 auto;min-width:180px;display:grid;gap:2px;padding:11px 15px;border:1px solid var(--ui-border);border-radius:16px;background:rgba(255,255,255,calc(var(--forge-glass-alpha,.62) * .72));backdrop-filter:blur(19px) saturate(150%);-webkit-backdrop-filter:blur(19px) saturate(150%);box-shadow:var(--ui-shadow);text-align:right;}
+#app .forge-home-clock-label{font:800 8px var(--mono);letter-spacing:1.4px;color:var(--ui-muted);}
+#app .forge-home-clock time{font:800 clamp(20px,2.5vw,26px)/1.2 "Oxanium",system-ui,sans-serif;color:var(--ui-accent);font-variant-numeric:tabular-nums;white-space:nowrap;}
+#app .forge-home-clock>span:last-child{color:var(--ui-muted);font-size:10px;}
+#app .forge-home-focus{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:17px;min-height:142px;margin:12px 0 22px;padding:clamp(18px,2.6vw,27px);border:1px solid rgba(255,255,255,.34);border-radius:22px;background:linear-gradient(118deg,#42101b 0%,#641824 46%,#8b2b3e 100%);color:#fff8f5;box-shadow:0 16px 38px rgba(74,17,27,.19);}
+#app .forge-home-focus:before{content:"";position:absolute;z-index:-1;inset:-80% -15%;background:linear-gradient(120deg,transparent 34%,rgba(255,255,255,.10) 47%,transparent 60%);transform:translateX(-22%);animation:forgeHomeSweep 9s ease-in-out infinite;}
+#app .forge-home-focus:after{content:"";position:absolute;z-index:-1;width:290px;height:290px;right:-80px;top:-145px;border:1px solid rgba(255,255,255,.19);border-radius:50%;box-shadow:0 0 0 30px rgba(255,255,255,.035),0 0 0 62px rgba(255,255,255,.025);}
+#app .forge-home-focus-art{width:56px;height:56px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.32);border-radius:18px;background:rgba(255,255,255,.10);color:#ffe3e8;}
+#app .forge-home-focus-art .forge-icon{width:31px;height:31px;flex-basis:31px;}
+#app .forge-home-focus-copy{min-width:0;position:relative;z-index:1;}
+#app .forge-home-focus-kicker{font:800 9px var(--mono);letter-spacing:1.7px;color:#f5cbd4;}
+#app .forge-home-focus h3{margin:6px 0 4px!important;color:#fff8f5!important;font:850 clamp(19px,2.5vw,26px)/1.2 system-ui,sans-serif!important;letter-spacing:-.035em!important;}
+#app .forge-home-focus p{margin:0;color:#f5dfe3;font-size:12px;}
+#app .forge-home-focus-action{position:relative;z-index:1;display:inline-flex;align-items:center;gap:12px;padding:10px 15px!important;border:1px solid rgba(255,255,255,.55)!important;border-radius:999px!important;background:rgba(255,255,255,.12)!important;color:#fff!important;font-size:11px!important;white-space:nowrap;}
+#app .forge-home-section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:9px 2px 11px;}
+#app .forge-home-section-head h3{margin:4px 0 0!important;color:var(--ui-accent)!important;font-size:20px!important;letter-spacing:-.035em!important;}
+#app .forge-home-section-note{flex:none;color:var(--ui-muted);font:800 9px var(--mono);letter-spacing:1px;}
+#app .forge-home-tile-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(144px,1fr);gap:12px;align-items:stretch;margin:0 0 19px;}
+#app .forge-home-tile{position:relative;isolation:isolate;overflow:hidden;display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:space-between!important;gap:10px!important;width:100%;height:100%;min-width:0;min-height:144px;padding:16px!important;text-align:left!important;border:1px solid var(--ui-border)!important;border-radius:19px!important;background:rgba(255,255,255,calc(var(--forge-glass-alpha,.62) * .68))!important;color:var(--ui-text)!important;backdrop-filter:blur(19px) saturate(145%)!important;-webkit-backdrop-filter:blur(19px) saturate(145%)!important;box-shadow:var(--ui-shadow)!important;}
+#app .forge-home-tile:before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:linear-gradient(135deg,rgba(100,24,36,.13),transparent 48%,rgba(164,59,67,.07));opacity:.9;}
+#app .forge-home-tile:after{content:"";position:absolute;z-index:-1;right:-32px;bottom:-57px;width:138px;height:138px;border-radius:50%;border:1px solid rgba(100,24,36,.13);box-shadow:0 0 0 16px rgba(100,24,36,.025),0 0 0 34px rgba(100,24,36,.02);transition:transform .5s ease;}
+#app .forge-home-tile:hover{transform:translateY(-3px)!important;border-color:rgba(100,24,36,.36)!important;box-shadow:var(--ui-shadow-raised)!important;}
+#app .forge-home-tile:hover:after{transform:scale(1.18);}
+#app .forge-home-tile-icon{display:grid;place-items:center;width:39px;height:39px;flex:none;border:1px solid rgba(100,24,36,.18);border-radius:13px;background:rgba(100,24,36,.075);color:var(--ui-accent);}
+#app .forge-home-tile-icon .forge-icon{width:20px;height:20px;flex-basis:20px;}
+#app .forge-home-tile-copy{display:grid;gap:3px;min-width:0;width:100%;}
+#app .forge-home-tile-copy b{font:850 clamp(13px,1.2vw,16px)/1.2 system-ui,sans-serif;color:var(--ui-text)!important;letter-spacing:-.02em;overflow-wrap:anywhere;}
+#app .forge-home-tile-copy small{font-size:10px;line-height:1.4;color:var(--ui-muted)!important;overflow-wrap:anywhere;}
+#app .forge-home-tile-meta{display:flex;align-items:center;justify-content:space-between;gap:6px;width:100%;min-height:29px;padding:7px 9px;border:1px solid var(--line);border-radius:0 0 10px 10px;background:rgba(238,230,215,.88);font:800 8px/1.3 var(--mono);letter-spacing:.35px;color:#201A19;}
+#app .forge-home-tile-meta span{font-size:14px;line-height:1;}
+#app .forge-home-secondary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 18px;}
+#app .forge-home-secondary-card{position:relative;display:grid!important;grid-template-columns:auto minmax(0,1fr) auto;align-items:center!important;gap:12px!important;min-width:0;min-height:104px;padding:16px!important;text-align:left!important;border:1px solid var(--ui-border)!important;border-radius:19px!important;background:rgba(255,255,255,calc(var(--forge-glass-alpha,.62) * .66))!important;color:var(--ui-text)!important;backdrop-filter:blur(18px) saturate(145%)!important;-webkit-backdrop-filter:blur(18px) saturate(145%)!important;box-shadow:var(--ui-shadow)!important;}
+#app .forge-home-secondary-icon{width:44px;height:44px;display:grid;place-items:center;border-radius:14px;background:rgba(100,24,36,.09);color:var(--ui-accent);}
+#app .forge-home-secondary-icon .forge-icon{width:23px;height:23px;flex-basis:23px;}
+#app .forge-home-secondary-card>span:nth-child(2){display:grid;gap:4px;min-width:0;}
+#app .forge-home-secondary-card small{color:var(--ui-muted);font:800 8px var(--mono);letter-spacing:1px;}
+#app .forge-home-secondary-card b{color:var(--ui-accent);font:850 15px/1.25 system-ui,sans-serif;}
+#app .forge-home-secondary-card em{font-style:normal;color:var(--ui-muted);font-size:10px;}
+#app .forge-home-secondary-arrow{color:var(--ui-accent);font-size:20px;}
+#app .forge-home-bottom-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:12px;margin:0 0 16px;align-items:stretch;}
+#app .forge-home-panel{min-width:0;padding:17px!important;border:1px solid var(--ui-border)!important;border-radius:19px!important;background:rgba(255,255,255,calc(var(--forge-glass-alpha,.62) * .64))!important;color:var(--ui-text)!important;backdrop-filter:blur(18px) saturate(145%)!important;-webkit-backdrop-filter:blur(18px) saturate(145%)!important;box-shadow:var(--ui-shadow)!important;}
+#app .forge-home-panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px;}
+#app .forge-home-panel-head h3{margin:4px 0 0!important;color:var(--ui-accent)!important;font:850 17px/1.2 system-ui,sans-serif!important;}
+#app .forge-home-panel-head button{flex:none;padding:6px 9px!important;font-size:10px!important;}
+#app .forge-home-activity-row{display:flex!important;align-items:center!important;gap:9px!important;width:100%;min-width:0;padding:9px 1px!important;border:0!important;border-bottom:1px solid var(--ui-border)!important;border-radius:0!important;background:transparent!important;text-align:left!important;}
+#app .forge-home-activity-dot{width:8px;height:8px;flex:none;border-radius:50%;background:var(--ui-accent);box-shadow:0 0 0 4px rgba(100,24,36,.08);}
+#app .forge-home-activity-copy{display:grid;gap:2px;min-width:0;flex:1;}
+#app .forge-home-activity-copy b{font-size:11px;line-height:1.35;color:var(--ui-text)!important;overflow-wrap:anywhere;}
+#app .forge-home-activity-copy small{font:800 8px var(--mono);letter-spacing:.6px;color:var(--ui-muted)!important;}
+#app .forge-home-activity-row time,#app .forge-home-event-row time{flex:none;color:var(--ui-muted);font-size:9px;white-space:nowrap;}
+#app .forge-home-panel-divider{height:1px;background:var(--ui-border);margin:12px 0;}
+#app .forge-home-subhead{margin:0 0 5px;color:var(--ui-muted);font:800 8px var(--mono);letter-spacing:1px;}
+#app .forge-home-event-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 1px;color:var(--ui-text);font-size:10px;border-bottom:1px solid var(--ui-border);}
+#app .forge-home-empty{padding:12px 4px;color:var(--ui-muted);font-size:11px;line-height:1.5;}
+#app .forge-home-exam{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-width:0;padding:18px!important;border:1px solid rgba(255,255,255,.35)!important;border-radius:19px!important;background:linear-gradient(135deg,#42101b 0%,#641824 52%,#8b2b3e 100%)!important;color:#fff!important;box-shadow:0 13px 32px rgba(74,17,27,.18)!important;}
+#app .forge-home-exam:after{content:"";position:absolute;z-index:-1;right:-65px;bottom:-95px;width:230px;height:230px;border:1px solid rgba(255,255,255,.18);border-radius:50%;box-shadow:0 0 0 24px rgba(255,255,255,.035),0 0 0 52px rgba(255,255,255,.025);}
+#app .forge-home-exam :where(.forge-home-eyebrow,.forge-home-exam-type, h3,small,b,span){color:#fff!important;}
+#app .forge-home-exam-head{display:flex;justify-content:space-between;align-items:center;gap:8px;}
+#app .forge-home-exam-type{font:800 8px var(--mono);letter-spacing:1px;color:#f8dbe1!important;}
+#app .forge-home-exam h3{margin:5px 0!important;font:850 clamp(17px,2vw,21px)/1.25 system-ui,sans-serif!important;overflow-wrap:anywhere;}
+#app .forge-home-exam-footer{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding-top:12px;border-top:1px solid rgba(255,255,255,.24);}
+#app .forge-home-exam-footer>div{display:grid;gap:5px;min-width:0;}
+#app .forge-home-exam-footer small{font:800 8px var(--mono);letter-spacing:1px;color:#f1cbd4!important;}
+#app .forge-home-exam-footer>div:first-child b{font:750 13px/1.3 system-ui,sans-serif;color:#fff!important;}
+#app .forge-home-exam-count{padding-left:12px;border-left:1px solid rgba(255,255,255,.28);}
+#app .forge-home-exam-count b{font:850 27px/1 system-ui,sans-serif;color:#fff!important;white-space:nowrap;}
+#app .forge-home-exam-count b span{display:block;margin-top:4px;font:700 8px/1.2 var(--mono);color:#f1cbd4!important;letter-spacing:.5px;white-space:normal;}
+#app .forge-home-exam-link{align-self:flex-start;padding:6px 0!important;border:0!important;background:transparent!important;color:#fff!important;font-size:10px!important;}
+#app .forge-home-footerline{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:12px 2px 0;border-top:1px solid var(--ui-border);color:var(--ui-muted);font:800 8px var(--mono);letter-spacing:.8px;}
+#app .forge-home-backup{margin:0 0 12px;}
+
+/* Mode-aware surfaces: light remains light, maroon glass remains translucent, dark remains dark. */
+body[data-theme="light"] #app .forge-home-tile,
+body[data-theme="light"] #app .forge-home-secondary-card,
+body[data-theme="light"] #app .forge-home-panel{background:rgba(255,255,255,.58)!important;border-color:rgba(100,24,36,.13)!important;}
+body[data-theme="light"] #app .forge-home-tile:before{background:linear-gradient(135deg,rgba(100,24,36,.10),transparent 50%,rgba(164,59,67,.045));}
+body[data-theme="maroon-glass"] #app .forge-home-tile,
+body[data-theme="maroon-glass"] #app .forge-home-secondary-card,
+body[data-theme="maroon-glass"] #app .forge-home-panel{background:rgba(255,250,247,calc(var(--forge-glass-alpha,.62) * .66))!important;border-color:rgba(255,255,255,.74)!important;backdrop-filter:blur(var(--forge-glass-blur,20px)) saturate(var(--forge-glass-saturation,145%))!important;-webkit-backdrop-filter:blur(var(--forge-glass-blur,20px)) saturate(var(--forge-glass-saturation,145%))!important;}
+body[data-theme="maroon-glass"] #app .forge-home-tile-copy b{color:#302328!important;}
+body[data-theme="maroon-glass"] #app .forge-home-tile-copy small{color:#6d6065!important;}
+body[data-theme="dark"] #app .forge-home-tile,
+body[data-theme="dark"] #app .forge-home-secondary-card,
+body[data-theme="dark"] #app .forge-home-panel{background:rgba(41,32,39,calc(var(--forge-glass-alpha,.62) * .78))!important;border-color:rgba(239,211,220,.18)!important;backdrop-filter:blur(var(--forge-glass-blur,20px)) saturate(var(--forge-glass-saturation,145%))!important;-webkit-backdrop-filter:blur(var(--forge-glass-blur,20px)) saturate(var(--forge-glass-saturation,145%))!important;}
+body[data-theme="dark"] #app .forge-home-tile:before{background:linear-gradient(135deg,rgba(164,59,67,.22),transparent 56%,rgba(100,24,36,.16));}
+body[data-theme="dark"] #app .forge-home-tile-copy b,
+body[data-theme="dark"] #app .forge-home-activity-copy b,
+body[data-theme="dark"] #app .forge-home-event-row{color:#f4e9ec!important;}
+body[data-theme="dark"] #app .forge-home-tile-copy small,
+body[data-theme="dark"] #app .forge-home-activity-copy small,
+body[data-theme="dark"] #app .forge-home-activity-row time,
+body[data-theme="dark"] #app .forge-home-event-row time{color:#cbb9bf!important;}
+body[data-theme="dark"] #app .forge-home-tile-icon{background:rgba(226,154,168,.12);border-color:rgba(239,211,220,.2);color:#efb2bd;}
+body[data-theme="dark"] #app .forge-home-tile-meta{color:#efb2bd;border-color:rgba(239,211,220,.16);}
+body[data-theme="dark"] #app .forge-home-secondary-card b{color:#efb2bd!important;}
+body[data-theme="dark"] #app .forge-home-secondary-card em{color:#cbb9bf!important;}
+body[data-theme="dark"] #app .forge-home-panel-head h3{color:#efb2bd!important;}
+body[data-theme="dark"] #app .forge-home-footerline{color:#cbb9bf!important;}
+/* Calendar examination banner: solid maroon gradient, separated high-contrast title/date/countdown. */
+#app .calendar-commandbar{display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,auto)!important;align-items:center!important;gap:16px!important;padding:18px 20px!important;background:linear-gradient(118deg,#42101b 0%,#641824 52%,#852a3b 100%)!important;color:#fff!important;border:1px solid rgba(255,255,255,.28)!important;}
+#app .calendar-commandbar .calendar-exam-copy{display:grid;gap:5px;min-width:0;}
+#app .calendar-commandbar .calendar-exam-copy .kicker{color:#f5d5dc!important;opacity:1!important;}
+#app .calendar-commandbar .calendar-exam-title{display:block;color:#fff!important;font:850 clamp(17px,2vw,23px)/1.25 system-ui,sans-serif!important;overflow-wrap:anywhere;}
+#app .calendar-commandbar .calendar-exam-date{display:block;color:#f8e8eb!important;opacity:1!important;font:600 11px/1.45 system-ui,sans-serif!important;}
+#app .calendar-exam-countdown{display:grid;place-items:center;min-width:94px;padding:10px 12px;border:1px solid rgba(255,255,255,.38);border-radius:14px;background:rgba(255,255,255,.12);}
+#app .calendar-exam-countdown>b{display:grid;gap:3px;color:#fff!important;text-align:center;font:900 28px/1 system-ui,sans-serif!important;font-variant-numeric:tabular-nums;}
+#app .calendar-exam-countdown small{color:#f8dfe4!important;font:800 8px/1.3 var(--mono)!important;letter-spacing:.7px;}
+#app .calendar-commandbar .calendar-command-actions{justify-content:flex-end;min-width:0;}
+@media(max-width:900px){#app .forge-home-bottom-grid{grid-template-columns:1fr 1fr;}#app .calendar-commandbar{grid-template-columns:minmax(0,1fr) auto!important;}#app .calendar-command-actions{grid-column:1/-1;justify-content:flex-start;}}
+@media(max-width:680px){
+ #app .forge-home-header{align-items:stretch;flex-direction:column;gap:11px;margin-top:4px;}
+ #app .forge-home-clock{width:100%;min-width:0;text-align:left;grid-template-columns:auto auto;align-items:center;justify-content:space-between;padding:9px 12px;}
+ #app .forge-home-clock-label{grid-column:1/-1;}
+ #app .forge-home-focus{grid-template-columns:auto minmax(0,1fr);gap:12px;min-height:0;padding:17px 14px;border-radius:18px;}
+ #app .forge-home-focus-art{width:43px;height:43px;border-radius:13px;}
+ #app .forge-home-focus-art .forge-icon{width:24px;height:24px;flex-basis:24px;}
+ #app .forge-home-focus-action{grid-column:1/-1;justify-self:start;margin-left:55px;}
+ #app .forge-home-tile-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(130px,1fr);gap:9px;}
+ #app .forge-home-tile{min-height:130px;padding:13px!important;border-radius:16px!important;}
+ #app .forge-home-tile-icon{width:34px;height:34px;border-radius:11px;}
+ #app .forge-home-tile-icon .forge-icon{width:18px;height:18px;flex-basis:18px;}
+ #app .forge-home-tile-copy b{font-size:13px;}
+ #app .forge-home-tile-copy small{font-size:9px;}
+ #app .forge-home-tile-meta{font-size:7px;}
+ #app .forge-home-secondary-grid{grid-template-columns:1fr;gap:9px;}
+ #app .forge-home-secondary-card{min-height:88px;padding:13px!important;}
+ #app .forge-home-bottom-grid{grid-template-columns:1fr;gap:9px;}
+ #app .forge-home-panel,#app .forge-home-exam{padding:15px!important;}
+ #app .calendar-commandbar{grid-template-columns:minmax(0,1fr) auto!important;gap:10px!important;padding:15px!important;}
+ #app .calendar-command-actions{grid-column:1/-1;width:100%;}
+ #app .calendar-command-actions .calendar-control{flex:1 1 auto;}
+ #app .forge-home-footerline{font-size:7px;}
+}
+@media(max-width:370px){#app .forge-home-tile-grid{grid-template-columns:1fr;grid-auto-rows:minmax(105px,auto);}#app .forge-home-tile{min-height:105px;}#app .forge-home-focus-action{margin-left:0;}}
+@keyframes forgeHomeSweep{0%,100%{transform:translateX(-22%)}50%{transform:translateX(24%)}}
+@media(prefers-reduced-motion:reduce){#app .forge-home-focus:before{animation:none!important}#app .forge-home-tile:after{transition:none!important}}
+@media(prefers-reduced-transparency:reduce){#app .forge-home-tile,#app .forge-home-secondary-card,#app .forge-home-panel,#app .forge-home-clock{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:var(--ui-panel-solid)!important}}

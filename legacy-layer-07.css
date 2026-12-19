@@ -1,0 +1,90 @@
+/* Preserved FORGE v14.3.9 style block 07; cascade order retained. */
+/* FORGE v14.3.5 — homepage bottom panels, readable text, bottom navigation, persistent clock */
+#app .forge-home-bottom-grid{
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+  gap:14px!important;align-items:stretch!important;
+}
+#app .forge-home-bottom-grid>.forge-home-panel,
+#app .forge-home-bottom-grid>.forge-home-exam{
+  min-width:0!important;min-height:190px!important;height:100%!important;
+  box-sizing:border-box!important;border-radius:20px!important;
+  background:linear-gradient(135deg,#42101b 0%,#641824 54%,#852a3b 100%)!important;
+  border:1px solid rgba(255,255,255,.38)!important;
+  color:#fff!important;box-shadow:0 15px 34px rgba(65,15,28,.2),inset 0 1px 0 rgba(255,255,255,.2)!important;
+}
+#app .forge-home-bottom-grid>.forge-home-panel :where(h1,h2,h3,h4,b,strong,p,span,small,time,button),
+#app .forge-home-bottom-grid>.forge-home-exam :where(h1,h2,h3,h4,b,strong,p,span,small,time,button){
+  color:#fff!important;text-shadow:0 1px 1px rgba(28,5,12,.16);
+}
+#app .forge-home-bottom-grid .forge-home-panel-head h3{font-size:18px!important;line-height:1.25!important;}
+#app .forge-home-bottom-grid .forge-home-eyebrow,
+#app .forge-home-bottom-grid .forge-home-subhead,
+#app .forge-home-bottom-grid .forge-home-exam-footer small,
+#app .forge-home-bottom-grid .forge-home-activity-copy small,
+#app .forge-home-bottom-grid .forge-home-activity-row time,
+#app .forge-home-bottom-grid .forge-home-event-row time{
+  color:#f7dce2!important;opacity:1!important;
+}
+#app .forge-home-bottom-grid .forge-home-activity-row,
+#app .forge-home-bottom-grid .forge-home-event-row{border-color:rgba(255,255,255,.22)!important;}
+#app .forge-home-bottom-grid .forge-home-panel-divider{background:rgba(255,255,255,.24)!important;}
+#app .forge-home-bottom-grid .forge-home-activity-dot{background:#ffd6df!important;box-shadow:0 0 0 4px rgba(255,255,255,.12)!important;}
+#app .forge-home-bottom-grid .forge-home-exam-footer{border-color:rgba(255,255,255,.28)!important;}
+#app .forge-home-bottom-grid .forge-home-exam-count{border-color:rgba(255,255,255,.32)!important;}
+#app .forge-home-bottom-grid .forge-home-exam-link{color:#fff!important;text-decoration:underline;text-underline-offset:3px;}
+#app .forge-home-bottom-grid .forge-home-panel-head button{background:rgba(255,255,255,.13)!important;border:1px solid rgba(255,255,255,.32)!important;border-radius:999px!important;}
+#app .forge-home-bottom-grid .forge-home-empty{color:#f7e8eb!important;}
+/* Remove washed-out grey text on light surfaces; preserve high contrast on dark and maroon surfaces. */
+body:not([data-theme="dark"]) #app :where(.muted,.small,.eyebrow,.kicker,.safety-hint,.home-list-row small,.home-note small,.forge-home-eyebrow,.forge-home-section-note,.forge-home-tile-copy small,.forge-home-secondary-card em,.forge-home-clock-label,.forge-home-clock>span:last-child){
+  color:#171316!important;opacity:1!important;
+}
+body[data-theme="maroon-glass"] #app :where(.muted,.small,.eyebrow,.kicker,.safety-hint,.home-list-row small,.home-note small){
+  color:#21191c!important;opacity:1!important;
+}
+body[data-theme="dark"] #app :where(.muted,.small,.eyebrow,.kicker,.safety-hint,.home-list-row small,.home-note small){
+  color:#eee5e8!important;opacity:1!important;
+}
+/* Tablet/mobile primary navigation becomes a fixed bottom dock instead of sitting under search. */
+@media(max-width:1000px){
+  #nav{
+    position:fixed!important;left:12px!important;right:12px!important;
+    top:auto!important;bottom:calc(9px + env(safe-area-inset-bottom))!important;
+    z-index:120!important;margin:0!important;max-width:none!important;
+    box-shadow:0 12px 32px rgba(40,12,22,.18)!important;
+    background:rgba(255,250,249,.88)!important;
+    border:1px solid rgba(255,255,255,.78)!important;
+    backdrop-filter:blur(24px) saturate(170%)!important;
+    -webkit-backdrop-filter:blur(24px) saturate(170%)!important;
+  }
+  body[data-theme="dark"] #nav{background:rgba(35,27,33,.92)!important;border-color:rgba(255,255,255,.18)!important;}
+  body[data-theme="maroon-glass"] #nav{background:rgba(83,24,42,.78)!important;border-color:rgba(255,255,255,.4)!important;}
+  #app,.shell{padding-bottom:calc(100px + env(safe-area-inset-bottom))!important;}
+}
+/* Always-visible local clock, pinned to the upper-right while navigating and scrolling. */
+#forgePersistentClock{
+  position:fixed;z-index:115;top:12px;right:16px;display:grid;gap:1px;
+  min-width:138px;padding:7px 11px;border:1px solid rgba(255,255,255,.62);
+  border-radius:13px;background:rgba(255,250,249,.82);color:#4a1725;
+  box-shadow:0 7px 22px rgba(50,15,27,.12),inset 0 1px 0 rgba(255,255,255,.85);
+  backdrop-filter:blur(20px) saturate(160%);-webkit-backdrop-filter:blur(20px) saturate(160%);
+  text-align:right;pointer-events:none;
+}
+#forgePersistentClock b{font:800 17px/1.15 "Oxanium",system-ui,sans-serif;color:#4a1725;font-variant-numeric:tabular-nums;}
+#forgePersistentClock span{font:700 8px/1.3 system-ui,sans-serif;letter-spacing:.04em;color:#21191c;}
+body[data-theme="dark"] #forgePersistentClock{background:rgba(43,32,40,.9);border-color:rgba(255,255,255,.2);}
+body[data-theme="dark"] #forgePersistentClock b,body[data-theme="dark"] #forgePersistentClock span{color:#fff!important;}
+body[data-theme="maroon-glass"] #forgePersistentClock{background:rgba(93,28,46,.78);border-color:rgba(255,255,255,.48);}
+body[data-theme="maroon-glass"] #forgePersistentClock b,body[data-theme="maroon-glass"] #forgePersistentClock span{color:#fff!important;}
+@media(max-width:1000px){
+  #forgePersistentClock{top:8px;right:10px;min-width:116px;padding:5px 8px;}
+  #forgePersistentClock b{font-size:14px;}
+}
+@media(max-width:680px){
+  #app .forge-home-bottom-grid{grid-template-columns:minmax(0,1fr)!important;gap:11px!important;}
+  #app .forge-home-bottom-grid>.forge-home-panel,#app .forge-home-bottom-grid>.forge-home-exam{min-height:0!important;padding:17px!important;}
+  #nav{left:8px!important;right:8px!important;gap:3px!important;padding:5px!important;}
+  #nav button{min-width:0!important;flex:1 1 auto!important;}
+  #forgePersistentClock{top:7px;right:8px;min-width:105px;padding:4px 7px;}
+  #forgePersistentClock b{font-size:12px;}
+  #forgePersistentClock span{font-size:7px;}
+}

@@ -1,0 +1,135 @@
+/* Preserved FORGE v14.3.9 style block 12; cascade order retained. */
+.utility-bar{
+  display:grid!important;
+  grid-template-columns:minmax(82px,auto) minmax(0,1fr) minmax(112px,auto) 46px!important;
+  align-items:center!important;gap:8px!important;
+  width:100%!important;min-width:0!important;box-sizing:border-box!important;
+  padding:9px 10px!important;
+}
+.utility-bar > button{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  flex:0 0 auto!important;min-width:0!important;height:48px!important;min-height:48px!important;
+  margin:0!important;padding:0 12px!important;gap:7px!important;white-space:nowrap!important;
+  box-sizing:border-box!important;
+}
+.utility-bar > button .forge-icon{width:21px!important;height:21px!important;flex:0 0 21px!important;}
+.utility-bar .global-search-label{
+  display:flex!important;align-items:center!important;gap:10px!important;
+  width:100%!important;min-width:0!important;max-width:none!important;
+  height:50px!important;min-height:50px!important;margin:0!important;padding:0 13px!important;
+  box-sizing:border-box!important;overflow:hidden!important;
+}
+.utility-bar .global-search-label .forge-toolbar-search-icon{
+  display:block!important;flex:0 0 21px!important;width:21px!important;height:21px!important;
+}
+.utility-bar .global-search-label input{
+  display:block!important;flex:1 1 0!important;width:100%!important;min-width:0!important;max-width:100%!important;
+  height:46px!important;min-height:46px!important;margin:0!important;padding:0!important;
+  font:600 16px/1.25 system-ui,sans-serif!important;letter-spacing:0!important;
+  overflow:hidden!important;text-overflow:ellipsis!important;box-sizing:border-box!important;
+}
+.utility-bar #themeToggle{width:46px!important;min-width:46px!important;padding:0!important;}
+@media(max-width:760px){
+  .utility-bar{
+    grid-template-columns:42px minmax(0,1fr) 42px 42px!important;
+    gap:6px!important;padding:7px!important;
+  }
+  .utility-bar>button,.utility-bar #sidebarToggle,.utility-bar #quickAddOpen,.utility-bar #themeToggle{
+    width:42px!important;min-width:42px!important;max-width:42px!important;height:44px!important;min-height:44px!important;
+    padding:0!important;border-radius:12px!important;
+  }
+  .utility-bar #sidebarToggle span,.utility-bar #quickAddOpen span{display:none!important;}
+  .utility-bar>button .forge-icon{width:21px!important;height:21px!important;flex-basis:21px!important;}
+  .utility-bar .global-search-label{height:46px!important;min-height:46px!important;padding:0 9px!important;gap:7px!important;}
+  .utility-bar .global-search-label .forge-toolbar-search-icon{width:19px!important;height:19px!important;flex-basis:19px!important;}
+  .utility-bar .global-search-label input{height:42px!important;min-height:42px!important;font-size:14px!important;}
+}
+@media(max-width:390px){
+  .utility-bar{grid-template-columns:38px minmax(0,1fr) 40px 38px!important;gap:5px!important;padding:6px!important;}
+  .utility-bar>button,.utility-bar #sidebarToggle,.utility-bar #quickAddOpen,.utility-bar #themeToggle{
+    width:100%!important;min-width:0!important;max-width:none!important;height:42px!important;min-height:42px!important;
+  }
+  .utility-bar #quickAddOpen .forge-icon{width:20px!important;height:20px!important;flex-basis:20px!important;}
+  .utility-bar .global-search-label{height:44px!important;min-height:44px!important;padding:0 7px!important;gap:5px!important;}
+  .utility-bar .global-search-label .forge-toolbar-search-icon{width:17px!important;height:17px!important;flex-basis:17px!important;}
+  .utility-bar .global-search-label input{font-size:13px!important;}
+}
+
+/* Recent Activity mirrors the Next Examination card: same surface, inset, typography and spacing. */
+#app .forge-home-bottom-grid>article.forge-home-panel{
+  position:relative!important;isolation:isolate!important;display:flex!important;flex-direction:column!important;
+  align-items:stretch!important;justify-content:flex-start!important;gap:13px!important;
+  min-width:0!important;min-height:238px!important;height:100%!important;box-sizing:border-box!important;
+  overflow:hidden!important;padding:20px!important;border:1px solid rgba(255,255,255,.34)!important;
+  border-radius:21px!important;background:linear-gradient(132deg,#3a0c16 0%,#5b1424 48%,#782438 100%)!important;
+  color:#fff!important;text-align:left!important;text-shadow:none!important;
+  box-shadow:0 14px 32px rgba(54,13,25,.20),inset 0 1px 0 rgba(255,255,255,.13)!important;
+}
+#app .forge-home-bottom-grid>article.forge-home-panel :where(h3,p,b,strong,small,span,div,time){
+  text-shadow:none!important;
+}
+#app .forge-home-bottom-grid>article.forge-home-panel .forge-home-panel-head{
+  display:flex!important;align-items:flex-start!important;justify-content:space-between!important;
+  flex-wrap:wrap!important;gap:10px!important;padding:0!important;margin:0!important;
+  border:0!important;background:transparent!important;box-shadow:none!important;
+}
+#app .forge-home-bottom-grid>article.forge-home-panel .forge-home-panel-head h3{
+  margin:5px 0 0!important;color:#fff!important;font:850 clamp(20px,2.2vw,25px)/1.25 system-ui,sans-serif!important;
+  letter-spacing:-.025em!important;overflow-wrap:anywhere!important;
+}
+#app .forge-home-bottom-grid>article.forge-home-panel .forge-home-eyebrow,
+#app .forge-home-bottom-grid>article.forge-home-panel .forge-home-subhead,
+#app .forge-home-bottom-grid>article.forge-home-panel .forge-home-activity-copy small,
+#app .forge-home-bottom-grid>article.forge-home-panel .forge-home-activity-row time,
+#app .forge-home-bottom-grid>article.forge-home-panel .forge-home-event-row time,
+#app .forge-home-bottom-grid>article.forge-home-panel .forge-home-empty{
+  color:#f4dfe3!important;opacity:1!important;
+}
+#app .forge-home-bottom-grid>article.forge-home-panel .forge-home-panel-head button{
+  flex:0 1 auto!important;max-width:100%!important;padding:8px 11px!important;
+  border:1px solid rgba(255,255,255,.34)!important;border-radius:999px!important;
+  background:rgba(255,255,255,.10)!important;color:#fff!important;font-size:11px!important;
+  white-space:normal!important;overflow-wrap:anywhere!important;box-shadow:none!important;
+}
+#app .forge-home-bottom-grid>article.forge-home-panel button.forge-home-activity-row{
+  display:grid!important;grid-template-columns:9px minmax(0,1fr) auto!important;align-items:center!important;
+  gap:10px!important;width:100%!important;min-width:0!important;padding:11px 2px!important;
+  border:0!important;border-bottom:1px solid rgba(255,255,255,.20)!important;border-radius:0!important;
+  background:transparent!important;color:#fff!important;box-shadow:none!important;text-align:left!important;
+}
+#app .forge-home-bottom-grid>article.forge-home-panel button.forge-home-activity-row :where(b,small,time,span){color:#fff!important;}
+#app .forge-home-bottom-grid>article.forge-home-panel .forge-home-panel-divider{border-color:rgba(255,255,255,.22)!important;}
+@media(max-width:760px){
+ #app .forge-home-bottom-grid>article.forge-home-panel{min-height:0!important;padding:19px!important;}
+}
+
+#app .forge-home-tile-meta{
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  width:calc(100% + 30px)!important;min-width:0!important;min-height:32px!important;
+  margin:7px -15px -15px!important;padding:8px 13px!important;box-sizing:border-box!important;
+  border:0!important;border-top:1px solid rgba(83,53,31,.30)!important;border-radius:0 0 15px 15px!important;
+  background:
+    repeating-linear-gradient(0deg,rgba(73,43,22,.08) 0 1px,transparent 1px 4px),
+    repeating-linear-gradient(91deg,rgba(255,246,225,.14) 0 2px,transparent 2px 21px),
+    linear-gradient(105deg,#d8bc96 0%,#c49b72 34%,#e0c6a2 62%,#bd9168 100%)!important;
+  color:#2c1b12!important;font:850 8px/1.3 var(--mono,monospace)!important;
+  letter-spacing:.045em!important;text-shadow:none!important;box-shadow:none!important;
+}
+#app .forge-home-tile-meta>span{color:#382216!important;font-size:15px!important;line-height:1!important;}
+#app .forge-home-tile{overflow:hidden!important;padding-bottom:15px!important;}
+@media(max-width:680px){
+ #app .forge-home-tile-meta{width:calc(100% + 30px)!important;margin:6px -15px -15px!important;padding:8px 12px!important;}
+}
+
+/* Daily motivation: bold, uppercase display treatment with a Horizon-like geometric fallback stack. */
+#app .motivation-card h3{
+  font-family:"Horizon","Arial Black","Franklin Gothic Heavy",Impact,system-ui,sans-serif!important;
+  font-weight:950!important;text-transform:uppercase!important;
+  letter-spacing:.035em!important;line-height:1.12!important;
+  font-size:clamp(19px,2.15vw,27px)!important;
+  overflow-wrap:anywhere!important;text-wrap:balance!important;
+}
+#app .motivation-card>.kicker{
+  font-family:"Horizon","Arial Black",Impact,system-ui,sans-serif!important;
+  font-weight:900!important;text-transform:uppercase!important;letter-spacing:.14em!important;
+}

@@ -1,0 +1,110 @@
+/* Preserved FORGE v14.3.9 style block 06; cascade order retained. */
+/* FORGE v14.3.4 — glass depth, maroon shimmer and homepage bottom safety.
+   Visual-only overrides. Existing theme selection, records and feature logic are unchanged. */
+
+/* Maroon Glass must read as glass, not as a pale opaque Light-mode surface. */
+body[data-theme="maroon-glass"]{
+  background:
+    radial-gradient(ellipse at 8% 4%,rgba(120,35,55,.18),transparent 34%),
+    radial-gradient(ellipse at 92% 18%,rgba(255,255,255,.36),transparent 30%),
+    radial-gradient(ellipse at 52% 100%,rgba(111,37,57,.12),transparent 42%),
+    linear-gradient(145deg,#ded1d0 0%,#e9dddd 46%,#d8c9ca 100%)!important;
+}
+body[data-theme="maroon-glass"] #app :where(
+ .card,.advanced-panel,.widget-card,.accuracy-metric,.control-card,
+ .calendar-main-card,.planner-panel,.mood-card,.home-next-card,.home-date-card,
+ .safety-panel,.home-surface,.forge-panel,.forge-focus-card,.forge-recent,
+ .calendar-shell,.calendar-stats,.subject-day,.subject-pie-card,.countdown-card,
+ .workload-day,.agenda-event,.mood-history,.retention-note,.recovery-record,
+ .chapter-readiness-panel,.safety-advanced,.forge-home-clock,.forge-home-tile,
+ .forge-home-secondary-card,.forge-home-panel,.forge-home-bottom-grid>article
+){
+  background-color:rgba(255,249,250,calc(var(--forge-glass-alpha,.62) * .30))!important;
+  background-image:linear-gradient(135deg,rgba(255,255,255,.22),rgba(255,255,255,.035) 42%,rgba(105,28,49,.055))!important;
+  border-color:rgba(255,255,255,.62)!important;
+  backdrop-filter:blur(max(22px,var(--forge-glass-blur,20px))) saturate(max(165%,var(--forge-glass-saturation,145%)))!important;
+  -webkit-backdrop-filter:blur(max(22px,var(--forge-glass-blur,20px))) saturate(max(165%,var(--forge-glass-saturation,145%)))!important;
+  box-shadow:0 12px 34px rgba(65,24,38,.10),inset 0 1px 0 rgba(255,255,255,.72),inset 0 -1px 0 rgba(255,255,255,.18)!important;
+}
+body[data-theme="maroon-glass"] #app .forge-home-tile,
+body[data-theme="maroon-glass"] #app .forge-home-secondary-card,
+body[data-theme="maroon-glass"] #app .forge-home-panel,
+body[data-theme="maroon-glass"] #app .forge-home-clock{
+  background-color:rgba(255,249,250,calc(var(--forge-glass-alpha,.62) * .27))!important;
+  border-color:rgba(255,255,255,.66)!important;
+}
+body[data-theme="maroon-glass"] #app :where(.forge-home-tile-copy b,.forge-home-secondary-card b,
+ .forge-home-panel-head h3,.forge-home-clock time){color:#4b1724!important;}
+body[data-theme="maroon-glass"] #app :where(.forge-home-tile-copy small,.forge-home-secondary-card em,
+ .forge-home-panel .forge-home-eyebrow,.forge-home-clock-label,.forge-home-clock>span:last-child){
+ color:#59434a!important;text-shadow:0 1px 0 rgba(255,255,255,.45)!important;
+}
+
+/* The bottom of the homepage gets a stable grid, safe insets and no clipped content. */
+#app .forge-home-page{padding-bottom:max(28px,env(safe-area-inset-bottom))!important;overflow:visible!important;}
+#app .forge-home-bottom-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)!important;align-items:stretch!important;min-width:0!important;margin-bottom:22px!important;}
+#app .forge-home-bottom-grid>.forge-home-panel,
+#app .forge-home-bottom-grid>.forge-home-exam{min-width:0!important;min-height:100%!important;box-sizing:border-box!important;}
+#app .forge-home-panel{padding:clamp(16px,2vw,22px)!important;overflow:hidden!important;}
+#app .forge-home-panel-head,#app .forge-home-activity-row,#app .forge-home-event-row{min-width:0!important;}
+#app .forge-home-activity-copy,#app .forge-home-event-row>span{min-width:0!important;overflow-wrap:anywhere!important;}
+#app .forge-home-activity-row time,#app .forge-home-event-row time{flex:0 0 auto!important;}
+#app .forge-home-exam{padding:clamp(17px,2.2vw,23px)!important;min-width:0!important;overflow:hidden!important;}
+#app .forge-home-exam h3{max-width:100%!important;overflow-wrap:anywhere!important;word-break:normal!important;}
+#app .forge-home-exam-footer{grid-template-columns:minmax(0,1fr) minmax(92px,auto)!important;gap:12px!important;}
+#app .forge-home-exam-footer>div:first-child b{overflow-wrap:anywhere!important;}
+#app .forge-home-footerline{margin-top:4px!important;padding:14px 4px max(14px,env(safe-area-inset-bottom))!important;line-height:1.55!important;}
+@media(max-width:760px){
+ #app .forge-home-bottom-grid{grid-template-columns:minmax(0,1fr)!important;gap:14px!important;}
+ #app .forge-home-bottom-grid>.forge-home-panel,#app .forge-home-bottom-grid>.forge-home-exam{min-height:0!important;}
+ #app .forge-home-exam{gap:14px!important;}
+ #app .forge-home-footerline{font-size:8px!important;}
+}
+@media(max-width:420px){
+ #app .forge-home-exam-footer{grid-template-columns:minmax(0,1fr) minmax(82px,auto)!important;gap:8px!important;}
+ #app .forge-home-exam-count{padding-left:9px!important;}
+ #app .forge-home-exam-count b{font-size:24px!important;}
+ #app .forge-home-panel-head{align-items:flex-start!important;flex-wrap:wrap!important;}
+ #app .forge-home-activity-row{align-items:flex-start!important;}
+}
+
+/* A moving specular highlight on maroon surfaces only; text stays above the sheen. */
+@keyframes forgeMaroonShimmer{
+  0%{transform:translateX(-145%) skewX(-18deg);opacity:0}
+  12%{opacity:.32}
+  42%{opacity:.18}
+  58%,100%{transform:translateX(165%) skewX(-18deg);opacity:0}
+}
+#app :where(.forge-home-focus,.forge-home-exam,.calendar-commandbar,.calendar-month-title,
+ .motivation-card,.focus-box,.deadline-strip,.planner-hero,.maroon-panel,.calendar-toolbar,
+ .calendar-header,.calendar-selected,.primary,.sidebar .active,#nav button.active){
+ position:relative!important;isolation:isolate!important;
+}
+#app :where(.forge-home-exam,.calendar-commandbar,.calendar-month-title,
+ .motivation-card,.focus-box,.deadline-strip,.planner-hero,.maroon-panel,
+ .calendar-toolbar,.calendar-header,.calendar-selected,.primary,.sidebar .active,#nav button.active)::before{
+ content:""!important;position:absolute!important;z-index:0!important;pointer-events:none!important;
+ top:-35%!important;bottom:-35%!important;left:0!important;width:34%!important;
+ background:linear-gradient(105deg,transparent 0%,rgba(255,255,255,.025) 28%,rgba(255,255,255,.23) 49%,rgba(255,225,232,.10) 58%,transparent 100%)!important;
+ transform:translateX(-145%) skewX(-18deg)!important;animation:forgeMaroonShimmer 7.8s ease-in-out infinite!important;
+ border:0!important;box-shadow:none!important;border-radius:inherit!important;
+}
+#app :where(.forge-home-exam,.calendar-commandbar,.calendar-month-title,
+ .motivation-card,.focus-box,.deadline-strip,.planner-hero,.maroon-panel,
+ .calendar-toolbar,.calendar-header,.calendar-selected,.primary,.sidebar .active,#nav button.active)>*{
+ position:relative;z-index:1;
+}
+/* The focus hero already has its own sweeping highlight; preserve that original effect. */
+#app .forge-home-focus:before{animation:forgeHomeSweep 9s ease-in-out infinite!important;}
+#app .forge-home-exam:before{border-radius:inherit!important;}
+@media(prefers-reduced-motion:reduce){
+ #app :where(.forge-home-exam,.calendar-commandbar,.calendar-month-title,
+ .motivation-card,.focus-box,.deadline-strip,.planner-hero,.maroon-panel,
+ .calendar-toolbar,.calendar-header,.calendar-selected,.primary,.sidebar .active,#nav button.active)::before{
+  animation:none!important;display:none!important;
+ }
+}
+#app .forge-home-overall-progress{margin:18px 0 10px;padding:14px 16px;border:1px solid var(--ui-border);border-radius:16px;background:var(--ui-card);color:var(--ui-text);}
+#app .forge-home-overall-progress>div:first-child{display:flex;justify-content:space-between;align-items:center;font:800 10px var(--mono);letter-spacing:.8px;}
+#app .forge-home-overall-track{height:9px;margin-top:9px;overflow:hidden;border-radius:99px;background:rgba(100,24,36,.14);}
+#app .forge-home-overall-track i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#4A111B,#922D3A);}

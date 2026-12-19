@@ -1,0 +1,64 @@
+/* Preserved FORGE v14.3.9 style block 05; cascade order retained. */
+/* Theme-qualified overrides are deliberate: they outrank legacy per-theme selectors. */
+body[data-theme="light"] #app :where(label,.muted,.small,.eyebrow,.kicker,.desc,.v13-muted,
+  .v13-eyebrow,.v13-page-head p,.v13-panel-head p,.v13-task-row small,.v13-list-row small,
+  .v13-habit-row small,.safety-hint,.retention-note){color:var(--ui-muted)!important;opacity:1!important;}
+body[data-theme="maroon-glass"] #app :where(label,.muted,.small,.eyebrow,.kicker,.desc,.v13-muted,
+  .v13-eyebrow,.v13-page-head p,.v13-panel-head p,.v13-task-row small,.v13-list-row small,
+  .v13-habit-row small,.safety-hint,.retention-note){color:var(--ui-muted)!important;opacity:1!important;}
+body[data-theme="dark"] #app :where(label,.muted,.small,.eyebrow,.kicker,.desc,.v13-muted,
+  .v13-eyebrow,.v13-page-head p,.v13-panel-head p,.v13-task-row small,.v13-list-row small,
+  .v13-habit-row small,.safety-hint,.retention-note){color:var(--ui-muted)!important;opacity:1!important;}
+body[data-theme="light"] #app :where(.card,.advanced-panel,.widget-card,.accuracy-metric,
+  .control-card,.calendar-main-card,.safety-panel,.v13-panel,.v13-form-panel,
+  .v13-project-card,.v13-goal-card,.v13-focus-stage,.v13-journal-item,.forge-home-tile,
+  .forge-home-panel,.forge-home-exam,.forge-home-secondary-card,.forge-home-clock,
+  .countdown-card,.workload-day,.agenda-event,.subject-day,.subject-pie-card,
+  .mood-card,.planner-panel,.v14-stopwatch-panel){padding-left:var(--forge-v1433-inset)!important;padding-right:var(--forge-v1433-inset)!important;}
+body[data-theme="maroon-glass"] #app :where(.card,.advanced-panel,.widget-card,.accuracy-metric,
+  .control-card,.calendar-main-card,.safety-panel,.v13-panel,.v13-form-panel,
+  .v13-project-card,.v13-goal-card,.v13-focus-stage,.v13-journal-item,.forge-home-tile,
+  .forge-home-panel,.forge-home-exam,.forge-home-secondary-card,.forge-home-clock,
+  .countdown-card,.workload-day,.agenda-event,.subject-day,.subject-pie-card,
+  .mood-card,.planner-panel,.v14-stopwatch-panel){padding-left:var(--forge-v1433-inset)!important;padding-right:var(--forge-v1433-inset)!important;}
+body[data-theme="dark"] #app :where(.card,.advanced-panel,.widget-card,.accuracy-metric,
+  .control-card,.calendar-main-card,.safety-panel,.v13-panel,.v13-form-panel,
+  .v13-project-card,.v13-goal-card,.v13-focus-stage,.v13-journal-item,.forge-home-tile,
+  .forge-home-panel,.forge-home-exam,.forge-home-secondary-card,.forge-home-clock,
+  .countdown-card,.workload-day,.agenda-event,.subject-day,.subject-pie-card,
+  .mood-card,.planner-panel,.v14-stopwatch-panel){padding-left:var(--forge-v1433-inset)!important;padding-right:var(--forge-v1433-inset)!important;}
+body[data-theme="light"] #app .calendar-commandbar,
+body[data-theme="maroon-glass"] #app .calendar-commandbar,
+body[data-theme="dark"] #app .calendar-commandbar{
+ background-color:#541522!important;
+ background-image:linear-gradient(118deg,#351018 0%,#641824 54%,#81283b 100%)!important;
+ color:#fff!important;
+}
+body[data-theme="light"] #app .calendar-commandbar .calendar-exam-title,
+body[data-theme="maroon-glass"] #app .calendar-commandbar .calendar-exam-title,
+body[data-theme="dark"] #app .calendar-commandbar .calendar-exam-title{
+ color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important;visibility:visible!important;
+ text-shadow:0 1px 2px rgba(25,0,7,.3)!important;
+}
+body[data-theme="light"] #app .calendar-commandbar .calendar-exam-date,
+body[data-theme="maroon-glass"] #app .calendar-commandbar .calendar-exam-date,
+body[data-theme="dark"] #app .calendar-commandbar .calendar-exam-date{
+ color:#ffeef1!important;-webkit-text-fill-color:#ffeef1!important;opacity:1!important;
+}
+body[data-theme="light"] #app .calendar-commandbar .calendar-exam-countdown,
+body[data-theme="maroon-glass"] #app .calendar-commandbar .calendar-exam-countdown,
+body[data-theme="dark"] #app .calendar-commandbar .calendar-exam-countdown{background:rgba(255,255,255,.13)!important;}
+body[data-theme="light"] #app .calendar-commandbar .calendar-exam-copy .kicker,
+body[data-theme="maroon-glass"] #app .calendar-commandbar .calendar-exam-copy .kicker,
+body[data-theme="dark"] #app .calendar-commandbar .calendar-exam-copy .kicker,
+body[data-theme="light"] #app .calendar-commandbar .calendar-exam-countdown small,
+body[data-theme="maroon-glass"] #app .calendar-commandbar .calendar-exam-countdown small,
+body[data-theme="dark"] #app .calendar-commandbar .calendar-exam-countdown small{
+ color:#ffe1e7!important;-webkit-text-fill-color:#ffe1e7!important;opacity:1!important;
+}
+body[data-theme="light"] #modalRoot .modal-panel label,
+body[data-theme="maroon-glass"] #modalRoot .modal-panel label,
+body[data-theme="dark"] #modalRoot .modal-panel label{opacity:1!important;}
+body[data-theme="light"] #modalRoot .modal-panel :where(input,select,textarea),
+body[data-theme="maroon-glass"] #modalRoot .modal-panel :where(input,select,textarea),
+body[data-theme="dark"] #modalRoot .modal-panel :where(input,select,textarea){opacity:1!important;}

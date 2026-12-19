@@ -1,0 +1,243 @@
+/* Preserved FORGE v14.3.9 style block 04; cascade order retained. */
+/* FORGE v14.3.3 — contrast, text-safe spacing, Quick Add and page motion.
+   Scoped visual layer only: no data schema, storage, modules or feature logic changes. */
+:root{
+  --forge-v1433-radius:18px;
+  --forge-v1433-inset:clamp(16px,1.75vw,23px);
+}
+
+/* Keep the text roles explicit in each existing appearance mode. */
+body[data-theme="light"]{
+  --ui-label:#514a53;
+  --ui-muted:#625b64;
+  --ui-text:#28252a;
+  --ui-border:#ded9df;
+  --ui-input:#fff;
+}
+body[data-theme="maroon-glass"]{
+  --ui-label:#51434a;
+  --ui-muted:#62545b;
+  --ui-text:#302328;
+  --ui-accent:#641824;
+  --ui-accent-text:#fff9f6;
+  --ui-input:rgba(255,255,255,.90);
+}
+body[data-theme="dark"]{
+  --ui-label:#e9dce1;
+  --ui-muted:#cbbbc3;
+  --ui-text:#f3eaed;
+  --ui-border:rgba(239,211,220,.22);
+  --ui-input:rgba(29,23,28,.96);
+}
+
+/* Common readable text roles across all main screens. */
+#app{color:var(--ui-text)!important;}
+#app :where(.muted,.small,.desc,.eyebrow,.kicker,.v13-muted,.v13-eyebrow,
+  .v13-page-head p,.v13-dashboard-head p,.v13-panel-head p,.v13-list-row small,
+  .v13-task-row small,.v13-habit-row small,.safety-hint,.drag-hint,
+  .retention-note,.forge-home-eyebrow,.forge-home-section-note){
+  color:var(--ui-muted)!important;opacity:1!important;
+}
+#app :where(label,.form-label,.v13-form-grid label,.v13-span){
+  color:var(--ui-label)!important;opacity:1!important;
+}
+#app :where(.v13-panel,.v13-form-panel,.v13-project-card,.v13-goal-card,
+  .v13-focus-stage,.v13-journal-item) :where(p,small,label,li){
+  color:var(--ui-muted)!important;opacity:1!important;
+}
+#app :where(.v13-panel,.v13-form-panel,.v13-project-card,.v13-goal-card,
+  .v13-focus-stage,.v13-journal-item) :where(h2,h3,h4){
+  color:var(--ui-accent)!important;opacity:1!important;
+}
+#app :where(input,select,textarea){
+  color:var(--ui-text)!important;
+  background:var(--ui-input)!important;
+  border-color:var(--ui-border)!important;
+}
+#app :where(input,textarea)::placeholder{color:var(--ui-muted)!important;opacity:1!important;}
+#app :where(input,select,textarea):disabled{opacity:.72!important;}
+#app :where(.tag,.pill,.badge,.status){opacity:1!important;}
+
+/* Text-safe insets and wrapping for rounded cards, panels and nested rows. */
+#app :where(.card,.advanced-panel,.widget-card,.accuracy-metric,.control-card,
+  .calendar-main-card,.safety-panel,.v13-panel,.v13-form-panel,.v13-project-card,
+  .v13-goal-card,.v13-focus-stage,.v13-journal-item,.forge-home-tile,
+  .forge-home-panel,.forge-home-exam,.forge-home-secondary-card,.forge-home-clock,
+  .countdown-card,.workload-day,.agenda-event,.subject-day,.subject-pie-card,
+  .mood-card,.planner-panel,.v14-stopwatch-panel){
+  box-sizing:border-box;min-width:0;
+  padding-left:var(--forge-v1433-inset)!important;
+  padding-right:var(--forge-v1433-inset)!important;
+}
+#app :where(.card,.advanced-panel,.widget-card,.accuracy-metric,.control-card,
+  .calendar-main-card,.safety-panel,.v13-panel,.v13-form-panel,.v13-project-card,
+  .v13-goal-card,.v13-focus-stage,.v13-journal-item,.forge-home-tile,
+  .forge-home-panel,.forge-home-exam,.forge-home-secondary-card,.forge-home-clock,
+  .countdown-card,.workload-day,.agenda-event,.subject-day,.subject-pie-card,
+  .mood-card,.planner-panel,.v14-stopwatch-panel) > *{min-width:0;max-width:100%;}
+#app :where(.card,.advanced-panel,.v13-panel,.v13-form-panel,.v13-project-card,
+  .v13-goal-card,.v13-focus-stage,.v13-journal-item,.forge-home-tile,
+  .forge-home-panel,.forge-home-exam,.forge-home-secondary-card) :where(p,li,small,
+  strong,b,span,label,a,summary,figcaption,output){
+  min-width:0;max-width:100%;overflow-wrap:break-word;word-break:normal;opacity:1;
+}
+#app :where(.section-head,.v13-panel-head,.v13-page-head,.v13-dashboard-head,
+  .forge-home-panel-head,.forge-home-section-head,.v13-form-panel .panel-head){
+  min-width:0;gap:12px;padding-left:3px;padding-right:3px;
+}
+#app :where(.section-head,.v13-panel-head,.v13-page-head,.v13-dashboard-head,
+  .forge-home-panel-head,.forge-home-section-head) > *{min-width:0;max-width:100%;}
+#app :where(.form-grid,.v13-form-grid){min-width:0;gap:14px!important;}
+#app :where(.form-grid,.v13-form-grid) > label{min-width:0;max-width:100%;gap:7px!important;line-height:1.4;}
+#app :where(.form-grid,.v13-form-grid) :where(input,select,textarea){width:100%;max-width:100%;min-width:0;}
+@media(max-width:680px){
+  :root{--forge-v1433-inset:14px;}
+  #app :where(.card,.advanced-panel,.widget-card,.accuracy-metric,.control-card,
+    .calendar-main-card,.safety-panel,.v13-panel,.v13-form-panel,.v13-project-card,
+    .v13-goal-card,.v13-focus-stage,.v13-journal-item,.forge-home-tile,
+    .forge-home-panel,.forge-home-exam,.forge-home-secondary-card,.forge-home-clock,
+    .countdown-card,.workload-day,.agenda-event,.subject-day,.subject-pie-card,
+    .mood-card,.planner-panel,.v14-stopwatch-panel){padding-left:14px!important;padding-right:14px!important;}
+}
+
+/* Academic Calendar examination banner: a real maroon panel in every theme.
+   Explicit text fills prevent theme inheritance from dimming its title/date. */
+#app .calendar-commandbar{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) auto minmax(0,auto)!important;
+  align-items:center!important;gap:16px!important;min-width:0!important;
+  padding:clamp(16px,2vw,22px)!important;
+  background-color:#541522!important;
+  background-image:linear-gradient(118deg,#351018 0%,#641824 54%,#81283b 100%)!important;
+  color:#fff!important;border:1px solid rgba(255,255,255,.32)!important;
+  border-radius:18px!important;box-shadow:0 13px 32px rgba(65,18,30,.20)!important;
+  opacity:1!important;isolation:isolate;
+}
+#app .calendar-commandbar .calendar-exam-copy{display:grid;gap:6px;min-width:0;max-width:100%;}
+#app .calendar-commandbar .calendar-exam-copy .kicker{
+  color:#ffe1e7!important;-webkit-text-fill-color:#ffe1e7!important;
+  opacity:1!important;font-weight:850!important;letter-spacing:1.2px!important;
+}
+#app .calendar-commandbar .calendar-exam-title{
+  display:block!important;color:#fff!important;-webkit-text-fill-color:#fff!important;
+  opacity:1!important;visibility:visible!important;
+  font:850 clamp(18px,2vw,24px)/1.28 system-ui,sans-serif!important;
+  overflow-wrap:anywhere!important;text-shadow:0 1px 2px rgba(25,0,7,.28)!important;
+}
+#app .calendar-commandbar .calendar-exam-date{
+  display:block!important;color:#ffeef1!important;-webkit-text-fill-color:#ffeef1!important;
+  opacity:1!important;visibility:visible!important;font:650 12px/1.5 system-ui,sans-serif!important;
+}
+#app .calendar-commandbar .calendar-exam-countdown{
+  display:grid!important;place-items:center!important;min-width:96px!important;
+  padding:11px 13px!important;border:1px solid rgba(255,255,255,.42)!important;
+  border-radius:15px!important;background:rgba(255,255,255,.13)!important;
+}
+#app .calendar-commandbar .calendar-exam-countdown>b{
+  display:grid!important;gap:5px!important;color:#fff!important;-webkit-text-fill-color:#fff!important;
+  font:900 30px/1 system-ui,sans-serif!important;font-variant-numeric:tabular-nums!important;text-align:center!important;
+}
+#app .calendar-commandbar .calendar-exam-countdown small{
+  color:#ffe1e7!important;-webkit-text-fill-color:#ffe1e7!important;opacity:1!important;
+  font:850 8px/1.35 var(--mono)!important;letter-spacing:.8px!important;text-align:center!important;
+}
+#app .calendar-commandbar .calendar-command-actions{display:flex;align-items:center;justify-content:flex-end;gap:7px!important;flex-wrap:wrap;min-width:0;}
+#app .calendar-commandbar .calendar-command-actions button,
+#app .calendar-commandbar .calendar-command-actions input{
+  background:#fffaf6!important;color:#42131e!important;-webkit-text-fill-color:#42131e!important;
+  border:1px solid rgba(255,255,255,.9)!important;opacity:1!important;
+}
+#app .calendar-commandbar .calendar-command-actions button{min-height:40px;padding:8px 12px!important;}
+#app .calendar-commandbar .calendar-command-actions input{max-width:160px;min-height:40px;}
+@media(max-width:900px){
+  #app .calendar-commandbar{grid-template-columns:minmax(0,1fr) auto!important;}
+  #app .calendar-commandbar .calendar-command-actions{grid-column:1/-1;justify-content:flex-start;}
+}
+@media(max-width:560px){
+  #app .calendar-commandbar{grid-template-columns:minmax(0,1fr) auto!important;gap:10px!important;padding:15px!important;}
+  #app .calendar-commandbar .calendar-exam-title{font-size:17px!important;}
+  #app .calendar-commandbar .calendar-exam-countdown{min-width:78px!important;padding:9px!important;}
+  #app .calendar-commandbar .calendar-exam-countdown>b{font-size:25px!important;}
+  #app .calendar-commandbar .calendar-command-actions{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;}
+  #app .calendar-commandbar .calendar-command-actions button,
+  #app .calendar-commandbar .calendar-command-actions input{width:100%;max-width:none;min-width:0;padding-inline:7px!important;font-size:11px!important;}
+}
+
+/* Quick Add and all dialog content: strong labels, readable helpers and clear fields. */
+#modalRoot .modal-backdrop{
+  background:rgba(24,10,16,.58)!important;
+  backdrop-filter:blur(9px) saturate(115%)!important;
+  -webkit-backdrop-filter:blur(9px) saturate(115%)!important;
+  animation:forgeModalBackdropIn .18s ease-out both;
+}
+#modalRoot .modal-panel{
+  box-sizing:border-box;width:min(720px,100%)!important;max-width:100%;
+  padding:clamp(18px,2.4vw,26px)!important;
+  background:var(--ui-panel-raised)!important;color:var(--ui-text)!important;
+  border:1px solid var(--ui-border)!important;border-radius:20px!important;
+  box-shadow:0 24px 70px rgba(25,8,15,.28)!important;
+  opacity:1!important;animation:forgeModalPanelIn .24s cubic-bezier(.2,.75,.25,1) both;
+}
+#modalRoot .modal-panel .modal-head{
+  align-items:center!important;gap:14px!important;padding:0 0 13px!important;
+  margin:0 0 15px!important;border-bottom:1px solid var(--ui-border)!important;
+}
+#modalRoot .modal-panel .modal-head h2{
+  margin:0!important;color:var(--ui-accent)!important;font:850 23px/1.2 system-ui,sans-serif!important;
+}
+#modalRoot .modal-panel label,
+#modalRoot .modal-panel .form-grid label{
+  display:flex!important;flex-direction:column!important;align-items:stretch!important;
+  gap:7px!important;min-width:0!important;color:var(--ui-label)!important;
+  font:750 12px/1.4 system-ui,sans-serif!important;opacity:1!important;
+}
+#modalRoot .modal-panel :where(input,select,textarea){
+  box-sizing:border-box!important;width:100%!important;max-width:100%!important;min-width:0!important;
+  min-height:43px!important;padding:10px 12px!important;
+  background:var(--ui-input)!important;color:var(--ui-text)!important;
+  border:1px solid var(--ui-border)!important;border-radius:11px!important;
+  box-shadow:inset 0 1px 2px rgba(30,20,25,.045)!important;
+  font:600 13px/1.4 system-ui,sans-serif!important;opacity:1!important;
+}
+#modalRoot .modal-panel textarea{min-height:76px!important;resize:vertical!important;}
+#modalRoot .modal-panel :where(input,textarea)::placeholder{color:var(--ui-muted)!important;opacity:1!important;}
+#modalRoot .modal-panel select option{background:#fff!important;color:#302328!important;}
+#modalRoot .modal-panel p.muted,
+#modalRoot .modal-panel .muted,
+#modalRoot .modal-panel label small{
+  color:var(--ui-muted)!important;opacity:1!important;font-size:12px!important;line-height:1.55!important;
+}
+#modalRoot .modal-panel .form-grid{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))!important;gap:14px!important;min-width:0!important;}
+#modalRoot .modal-panel .modal-foot{display:flex;justify-content:flex-end;gap:9px!important;flex-wrap:wrap;margin-top:16px!important;padding-top:12px!important;border-top:1px solid var(--ui-border)!important;}
+#modalRoot .modal-panel .modal-foot button{min-height:42px!important;padding:9px 15px!important;border-radius:11px!important;font-weight:800!important;}
+#modalRoot .modal-panel button.primary{background:var(--ui-accent)!important;color:var(--ui-accent-text)!important;border-color:var(--ui-accent)!important;}
+body[data-theme="light"] #modalRoot .modal-panel{background:rgba(255,255,255,.98)!important;}
+body[data-theme="maroon-glass"] #modalRoot .modal-panel{
+  background:rgba(255,250,247,.94)!important;border-color:rgba(255,255,255,.9)!important;
+  backdrop-filter:blur(25px) saturate(150%)!important;-webkit-backdrop-filter:blur(25px) saturate(150%)!important;
+}
+body[data-theme="maroon-glass"] #modalRoot .modal-panel :where(input,select,textarea){
+  background:rgba(255,255,255,.94)!important;color:#302328!important;border-color:rgba(100,24,36,.22)!important;
+}
+body[data-theme="dark"] #modalRoot .modal-panel{background:#292128!important;border-color:rgba(239,211,220,.24)!important;}
+body[data-theme="dark"] #modalRoot .modal-panel :where(input,select,textarea){background:#1d171c!important;color:#fff4f6!important;border-color:rgba(239,211,220,.25)!important;}
+body[data-theme="dark"] #modalRoot .modal-panel select option{background:#292128!important;color:#fff4f6!important;}
+body[data-theme="dark"] #modalRoot .modal-panel :where(label,p,small,.muted){color:#e6d9df!important;}
+@media(max-width:560px){
+  #modalRoot .modal-backdrop{padding:4vh 10px calc(14px + env(safe-area-inset-bottom))!important;}
+  #modalRoot .modal-panel{width:100%!important;max-height:90dvh!important;padding:16px!important;border-radius:17px!important;}
+  #modalRoot .modal-panel .form-grid{grid-template-columns:1fr!important;gap:12px!important;}
+  #modalRoot .modal-panel .modal-foot{position:sticky;bottom:-1px;background:inherit;padding-top:12px!important;}
+}
+
+/* Subtle page entrance motion for every registered main view and dialog. */
+#app > *{animation:forgeMainPageIn .30s cubic-bezier(.2,.72,.25,1) both;}
+#app > *:nth-child(2){animation-delay:.025s;}
+#app > *:nth-child(3){animation-delay:.045s;}
+#app > *:nth-child(4){animation-delay:.065s;}
+@keyframes forgeMainPageIn{from{opacity:0;transform:translate3d(0,8px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+@keyframes forgeModalBackdropIn{from{opacity:0}to{opacity:1}}
+@keyframes forgeModalPanelIn{from{opacity:0;transform:translate3d(0,12px,0) scale(.99)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+@media(prefers-reduced-motion:reduce){
+  #app > *,#modalRoot .modal-backdrop,#modalRoot .modal-panel{animation:none!important;transform:none!important;}
+}
